@@ -1,3 +1,3 @@
-sl.no|name|usn
+sl|name|usn
 
 1|neel|678
